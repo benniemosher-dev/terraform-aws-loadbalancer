@@ -15,6 +15,6 @@ permissions:
 jobs:
   ci-terraform:
     name: Continuous Integration for Terraform
-    uses: "benniemosher-dev/.github/.github/workflows/ci-terraform.yml@85058563a656a5e7f5e2147e593ec6a58aba85f3" # v1.2.7
+    uses: "benniemosher-dev/.github/.github/workflows/ci-terraform.yml@b7ab56c1cb2143d0ea42a34939802f3e141ba4e6" # v1.2.21
     secrets:
       INFRACOST_API_KEY: ${{ secrets.INFRACOST_API_KEY }}
